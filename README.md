@@ -37,11 +37,24 @@ Download `data_graphs.py` and `data_charts.py` from the
 [releases](https://github.com/arriba-tools/graph-data/releases) and put them next to your script. Keep
 them unchanged, so that a later release can replace them.
 
-Or install them as a package:
+Or install them as a package with [uv](https://docs.astral.sh/uv/). In a project with a
+`pyproject.toml`:
 
 ```
-uv add git+https://github.com/arriba-tools/graph-data
+uv add git+https://github.com/arriba-tools/graph-data --tag 1.0.0
 ```
+
+For a script on its own, put this at the top and run it with `uv run graph.py`:
+
+```python
+# /// script
+# requires-python = ">=3.9"
+# dependencies = ["graph-data @ git+https://github.com/arriba-tools/graph-data@1.0.0"]
+# ///
+```
+
+Name a release, so that a later one can't change your graphs. Delete any copies of the two files next
+to your script, since Python uses those first.
 
 Needs Python 3.9 or later.
 
