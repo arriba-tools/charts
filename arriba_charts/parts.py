@@ -1,11 +1,6 @@
-"""Shared SVG drawing primitives for data graphs.
+"""The parts that charts are drawn with: the canvas, colors, axes, marks and labels.
 
-Canonical copy: data_graphs.py in github.com/arriba-tools/graph-data. Projects vendor
-this file next to their graph scripts, edit the canonical copy and copy it back out
-rather than changing a vendored one. Standard library only. The whole charts built
-on it are in data_charts.py.
-
-    from data_graphs import GRID, INK, SERIES, Svg, footnote, marker
+    from arriba_charts import GRID, INK, SERIES, Svg, footnote, marker
 """
 
 import math

@@ -72,13 +72,16 @@ jobs:
       - name: Build
         run: uv build
 
-      # The modules on their own are for projects that vendor them.
+      # The folder on its own is for projects that copy it.
+      - name: Zip the folder
+        run: git archive --format=zip --output=arriba_charts.zip HEAD arriba_charts
+
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ needs.prepare.outputs.version }}
         run: |
-          gh release create "$VERSION" data_graphs.py data_charts.py render_svg.py dist/* \
+          gh release create "$VERSION" arriba_charts.zip dist/* \
             --repo "${{ github.repository }}" \
             --title "$VERSION" \
             --generate-notes
