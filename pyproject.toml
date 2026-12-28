@@ -1,6 +1,6 @@
 [project]
 name = "arriba-charts"
-version = "1.0.0"
+version = "1.0.1"
 description = "Data graphs as standalone SVGs from Python, in light and dark mode, with no dependencies"
 readme = "README.md"
 license = "MIT"
