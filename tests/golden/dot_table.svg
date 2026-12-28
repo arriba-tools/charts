@@ -61,5 +61,5 @@
 <text x="16.0" y="328.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">reproduce: UPDATE=1 python3 -m unittest discover tests</text>
 <text x="16.0" y="298.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
 <text x="30.0" y="298.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">made-up numbers</text>
-<a href="https://github.com/arriba-tools/graph-data"><text x="744" y="328" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/arriba-tools/graph-data</text></a>
+<a href="https://github.com/arriba-tools/charts"><text x="744" y="328" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/arriba-tools/charts</text></a>
 </svg>

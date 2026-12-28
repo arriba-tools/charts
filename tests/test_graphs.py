@@ -6,7 +6,10 @@
 
 import os
 import pathlib
+import shutil
+import subprocess
 import sys
+import tempfile
 import unittest
 from xml.dom import minidom
 
@@ -14,8 +17,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GOLDEN = ROOT / "tests" / "golden"
 sys.path.insert(0, str(ROOT))
 
-import data_charts as c  # noqa: E402
-import data_graphs as g  # noqa: E402
+import arriba_charts  # noqa: E402
+from arriba_charts import charts as c  # noqa: E402
+from arriba_charts import parts as g  # noqa: E402
 
 WIDTH = 760
 BUILDS = ["1.0", "2.0", "2.1"]
@@ -119,7 +123,7 @@ def draw(graph):
     svg = g.Svg(WIDTH)
     height = g.footnote(svg, ["example 1.0", "example 2.0"], "Example CPU, 16 GB",
                         ["made-up numbers"], int(graph(svg)) + 16,
-                        repo_url="https://github.com/arriba-tools/graph-data",
+                        repo_url="https://github.com/arriba-tools/charts",
                         command="UPDATE=1 python3 -m unittest discover tests")
     return svg.finish(height)
 
@@ -146,6 +150,24 @@ class Graphs(unittest.TestCase):
         self.assertNotIn(g.SURFACE, text)
         self.assertIn('[fill="#ffffff"]{fill:#000000}', text)
         self.assertIn("a &lt; b", text)
+
+
+class Package(unittest.TestCase):
+    def test_exports(self):
+        for name in arriba_charts.__all__:
+            self.assertIs(getattr(arriba_charts, name), getattr(c, name, getattr(g, name, None)))
+
+    def test_works_as_a_copied_folder(self):
+        with tempfile.TemporaryDirectory() as folder:
+            shutil.copytree(ROOT / "arriba_charts", pathlib.Path(folder) / "arriba_charts",
+                            ignore=shutil.ignore_patterns("__pycache__"))
+            script = pathlib.Path(folder) / "graph.py"
+            script.write_text("import arriba_charts\nprint(arriba_charts.__file__)\n")
+            for command in ([str(script)], ["-m", "arriba_charts.render", "--help"],
+                            ["arriba_charts/render.py", "--help"]):
+                run = subprocess.run([sys.executable, "-B", *command], cwd=folder,
+                                     capture_output=True, text=True)
+                self.assertEqual(run.returncode, 0, run.stderr)
 
 
 class Formats(unittest.TestCase):

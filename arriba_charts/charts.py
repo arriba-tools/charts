@@ -1,19 +1,15 @@
 """Whole charts, each drawn by one call with its own axes, headings and labels.
 
-Canonical copy: data_charts.py in github.com/arriba-tools/graph-data. It draws with
-data_graphs.py, so projects vendor both files side by side and edit the canonical
-copies rather than a vendored one. Standard library only.
-
-    from data_charts import bar_table, line_graph
+    from arriba_charts import bar_table, line_graph
 """
 
 import math
 import statistics
 import textwrap
 
-from data_graphs import (GRID, INK, INK_SOFT, SERIES, SHAPES, SURFACE, Axis, axes, bar_path,
-                         better_arrow, better_hint, dodge_markers, esc, fmt_pct, marker, nice_step,
-                         nice_ticks, pct, text_width)
+from .parts import (GRID, INK, INK_SOFT, SERIES, SHAPES, SURFACE, Axis, axes, bar_path,
+                    better_arrow, better_hint, dodge_markers, esc, fmt_pct, marker, nice_step,
+                    nice_ticks, pct, text_width)
 
 LABEL_GAP = 28
 
