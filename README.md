@@ -145,6 +145,9 @@ machine for the footnote.
 You decide which changes are real and pass that to `heat_cell`. With `floor`, the ones that aren't are
 striped.
 
+Pass `known=True` to fold the corner of a change that an existing issue causes, and name the issue in the
+key with `heat_key(..., known="known issue: slow disk")`.
+
 ### Plots of your own
 
 ![Speed against size, with a stretch outlined and a point called out](tests/golden/scatter.svg)

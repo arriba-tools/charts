@@ -5,7 +5,7 @@
 <text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Change by input and level</text>
 <text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Confirmed when past the noise of 5 passes</text>
 <text x="744.0" y="24" font-size="11" text-anchor="end"><tspan dx="1" font-size="15" fill="#1baf7a" fill-opacity="0.20">■</tspan><tspan dx="1" font-size="15" fill="#1baf7a" fill-opacity="0.40">■</tspan><tspan dx="1" font-size="15" fill="#1baf7a" fill-opacity="0.62">■</tspan><tspan dx="5" fill="#0b0b0b">faster</tspan><tspan dx="18" font-size="15" fill="#e34948" fill-opacity="0.20">■</tspan><tspan dx="1" font-size="15" fill="#e34948" fill-opacity="0.40">■</tspan><tspan dx="1" font-size="15" fill="#e34948" fill-opacity="0.62">■</tspan><tspan dx="5" fill="#0b0b0b">slower</tspan><tspan dx="18" font-size="15" fill="url(#heat-better)">■</tspan><tspan dx="1" font-size="15" fill="url(#heat-worse)">■</tspan><tspan dx="5" fill="#0b0b0b">unconfirmed</tspan><tspan dx="18" font-size="15" fill="#e7e6e2">■</tspan><tspan dx="5" fill="#0b0b0b">under 1%</tspan></text>
-<text x="744.0" y="40.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal">stronger color: 10% and 25% or more</text>
+<text x="744.0" y="40" font-size="10" text-anchor="end"><tspan font-size="10" fill="#e34948" fill-opacity="0.62">◣</tspan><tspan dx="4" font-size="11" fill="#0b0b0b">known issue: slow disk</tspan><tspan dx="18" fill="#52514e">stronger color: 10% and 25% or more</tspan></text>
 <text x="255.0" y="76.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">text</text>
 <line x1="124.0" y1="80.0" x2="386.0" y2="80.0" stroke="#e7e6e2" stroke-width="1"/>
 <text x="480.0" y="76.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">logs</text>
@@ -33,16 +33,19 @@
 <text x="435.0" y="120.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">+0.3%</text>
 </g>
 <g><title>x86: 18.0%</title>
-<rect x="481.0" y="103.0" width="88" height="26" rx="3" fill="#e34948" fill-opacity="0.40"/>
+<path d="M484.0,103.0 H560.0 L569.0,112.0 V126.0 a3,3 0 0 1 -3,3 H484.0 a3,3 0 0 1 -3,-3 V106.0 a3,3 0 0 1 3,-3 z" fill="#e34948" fill-opacity="0.40"/>
+<path d="M560.0,103.0 v9 h9 z" fill="#e34948" fill-opacity="0.82"/>
 <text x="525.0" y="120.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">+18%</text>
 </g>
 <text x="16.0" y="148.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">arm</text>
 <g><title>arm: -8.0%</title>
-<rect x="121.0" y="131.0" width="88" height="26" rx="3" fill="#1baf7a" fill-opacity="0.20"/>
+<path d="M124.0,131.0 H200.0 L209.0,140.0 V154.0 a3,3 0 0 1 -3,3 H124.0 a3,3 0 0 1 -3,-3 V134.0 a3,3 0 0 1 3,-3 z" fill="#1baf7a" fill-opacity="0.20"/>
+<path d="M200.0,131.0 v9 h9 z" fill="#1baf7a" fill-opacity="0.62"/>
 <text x="165.0" y="148.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">−8%</text>
 </g>
 <g><title>arm: 26.0%</title>
-<rect x="211.0" y="131.0" width="88" height="26" rx="3" fill="#e34948" fill-opacity="0.62"/>
+<path d="M214.0,131.0 H290.0 L299.0,140.0 V154.0 a3,3 0 0 1 -3,3 H214.0 a3,3 0 0 1 -3,-3 V134.0 a3,3 0 0 1 3,-3 z" fill="#e34948" fill-opacity="0.62"/>
+<path d="M290.0,131.0 v9 h9 z" fill="#e34948" fill-opacity="1.00"/>
 <text x="255.0" y="148.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">+26%</text>
 </g>
 <g><title>arm: 3.0%</title>

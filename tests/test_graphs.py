@@ -76,7 +76,7 @@ def change_bars(svg):
 def heatmap(svg):
     y = g.caption(svg, 16, 24, "Change by input and level",
                   "Confirmed when past the noise of 5 passes")
-    g.heat_key(svg, WIDTH - 16, 24, floor=1)
+    g.heat_key(svg, WIDTH - 16, 24, floor=1, known="known issue: slow disk")
     cols = [("text", "1"), ("text", "6"), ("text", "9"), ("logs", "1"), ("logs", "9")]
     g.heat_header(svg, 120, y + 6, cols, 90)
     changes = {"x86": [(-31.0, True), (-12.0, True), (-4.0, False), (0.3, True), (18.0, True)],
@@ -85,7 +85,7 @@ def heatmap(svg):
         svg.text(16, y + 50 + 28 * i, name, fill=g.INK)
         for k, (change, real) in enumerate(cells):
             g.heat_cell(svg, 120 + 90 * k, y + 32 + 28 * i, 90, 28, change, real,
-                        f"{name}: {change}%", floor=1)
+                        f"{name}: {change}%", floor=1, known=change in (26.0, -8.0, 18.0))
     return y + 32 + 28 * len(changes)
 
 
