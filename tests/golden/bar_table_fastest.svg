@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#138a9d"]{fill:#17a2b8}[stroke="#138a9d"]{stroke:#17a2b8}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="760" height="348" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Time per workload</text>
+<text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Each workload ran 3 or 4 times, 2.1 failed on search</text>
+<text x="744.0" y="24" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">■</tspan><tspan dx="5" fill="#0b0b0b">1.0</tspan><tspan dx="16" font-size="14" fill="#eb6834">■</tspan><tspan dx="5" fill="#0b0b0b">2.0</tspan><tspan dx="16" font-size="14" fill="#1baf7a">■</tspan><tspan dx="5" fill="#0b0b0b">2.1</tspan></text>
+<line x1="16.0" y1="58.0" x2="744.0" y2="58.0" stroke="#e7e6e2" stroke-width="2"/>
+<text x="16.0" y="76.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Workload</text>
+<text x="95.7" y="76.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Time · shorter is faster</text>
+<text x="678.2" y="76.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">Fastest</text>
+<text x="744.0" y="76.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">Change</text>
+<text x="16.0" y="130.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">startup</text>
+<line x1="95.7" y1="92.0" x2="95.7" y2="160.0" stroke="#e7e6e2" stroke-width="2"/>
+<line x1="16.0" y1="168.0" x2="744.0" y2="168.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="678.2" y="110.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">50.2 ms</text>
+<path d="M95.7 99.0 h432.7 a4 4 0 0 1 4 4 v6.0 a4 4 0 0 1 -4 4 h-432.7 z" fill="#2a78d6"><title>startup, 1.0: fastest 50.2 ms of 4, 50.2 ms to 58.0 ms</title></path>
+<g><circle cx="532.4" cy="106.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="532.4" cy="106.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 1.0: 50.2 ms</title></g>
+<g><circle cx="539.3" cy="102.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="539.3" cy="102.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 1.0: 51.0 ms</title></g>
+<g><circle cx="552.4" cy="106.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="552.4" cy="106.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 1.0: 52.5 ms</title></g>
+<g><circle cx="600.2" cy="106.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="600.2" cy="106.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 1.0: 58.0 ms</title></g>
+<text x="678.2" y="130.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">39.9 ms</text>
+<text x="744.0" y="130.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">-20.5%</text>
+<path d="M95.7 119.0 h343.1 a4 4 0 0 1 4 4 v6.0 a4 4 0 0 1 -4 4 h-343.1 z" fill="#eb6834"><title>startup, 2.0: fastest 39.9 ms of 4, 39.9 ms to 44.0 ms</title></path>
+<g><circle cx="442.8" cy="126.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="442.8" cy="126.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.0: 39.9 ms</title></g>
+<g><circle cx="444.5" cy="122.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="444.5" cy="122.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.0: 40.1 ms</title></g>
+<g><circle cx="452.3" cy="126.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="452.3" cy="126.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.0: 41.0 ms</title></g>
+<g><circle cx="478.4" cy="126.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="478.4" cy="126.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.0: 44.0 ms</title></g>
+<text x="678.2" y="150.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">30.2 ms</text>
+<text x="744.0" y="150.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">-39.8%</text>
+<path d="M95.7 139.0 h258.7 a4 4 0 0 1 4 4 v6.0 a4 4 0 0 1 -4 4 h-258.7 z" fill="#1baf7a"><title>startup, 2.1: fastest 30.2 ms of 4, 30.2 ms to 37.5 ms</title></path>
+<g><circle cx="358.4" cy="146.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#1baf7a"/><circle cx="358.4" cy="146.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.1: 30.2 ms</title></g>
+<g><circle cx="364.5" cy="142.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#1baf7a"/><circle cx="364.5" cy="142.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.1: 30.9 ms</title></g>
+<g><circle cx="365.3" cy="150.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#1baf7a"/><circle cx="365.3" cy="150.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.1: 31.0 ms</title></g>
+<g><circle cx="421.9" cy="146.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#1baf7a"/><circle cx="421.9" cy="146.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>startup, 2.1: 37.5 ms</title></g>
+<text x="16.0" y="214.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">search</text>
+<line x1="95.7" y1="176.0" x2="95.7" y2="244.0" stroke="#e7e6e2" stroke-width="2"/>
+<line x1="16.0" y1="252.0" x2="744.0" y2="252.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="678.2" y="194.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">118.0 ms</text>
+<path d="M95.7 183.0 h443.6 a4 4 0 0 1 4 4 v6.0 a4 4 0 0 1 -4 4 h-443.6 z" fill="#2a78d6"><title>search, 1.0: fastest 118.0 ms of 3, 118.0 ms to 125.0 ms</title></path>
+<g><circle cx="543.3" cy="190.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="543.3" cy="190.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>search, 1.0: 118.0 ms</title></g>
+<g><circle cx="550.9" cy="190.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="550.9" cy="190.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>search, 1.0: 120.0 ms</title></g>
+<g><circle cx="569.9" cy="190.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#2a78d6"/><circle cx="569.9" cy="190.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>search, 1.0: 125.0 ms</title></g>
+<text x="678.2" y="214.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">129.5 ms</text>
+<text x="744.0" y="214.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">+9.7%</text>
+<path d="M95.7 203.0 h487.2 a4 4 0 0 1 4 4 v6.0 a4 4 0 0 1 -4 4 h-487.2 z" fill="#eb6834"><title>search, 2.0: fastest 129.5 ms of 3, 129.5 ms to 133.0 ms</title></path>
+<g><circle cx="586.9" cy="210.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="586.9" cy="210.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>search, 2.0: 129.5 ms</title></g>
+<g><circle cx="592.6" cy="206.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="592.6" cy="206.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>search, 2.0: 131.0 ms</title></g>
+<g><circle cx="600.2" cy="210.0" r="3" stroke-width="1.25" fill="#fcfcfb" stroke="#eb6834"/><circle cx="600.2" cy="210.0" r="3" stroke-width="1.25" fill="none" stroke="#0b0b0b" stroke-opacity="0.5"/><title>search, 2.0: 133.0 ms</title></g>
+<text x="678.2" y="234.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">failed</text>
+<text x="744.0" y="234.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums"></text>
+<text x="16.0" y="270.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Bars show the fastest, dots show runs (3 to 4 of each). Each row starts at zero with its own scale.</text>
+<text x="16.0" y="322.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">example 1.0  ·  example 2.0  ·  Example CPU, 16 GB</text>
+<text x="16.0" y="336.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">reproduce: UPDATE=1 python3 -m unittest discover tests</text>
+<text x="16.0" y="306.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="306.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">made-up numbers</text>
+<a href="https://github.com/arriba-tools/graph-data"><text x="744" y="336" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/arriba-tools/graph-data</text></a>
+</svg>
