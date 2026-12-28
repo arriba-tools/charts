@@ -1,15 +1,14 @@
-# graph-data
+# arriba-charts
 
-[![Build](https://github.com/arriba-tools/graph-data/actions/workflows/build.yml/badge.svg)](https://github.com/arriba-tools/graph-data/actions/workflows/build.yml)
-[![Lint](https://github.com/arriba-tools/graph-data/actions/workflows/lint.yml/badge.svg)](https://github.com/arriba-tools/graph-data/actions/workflows/lint.yml)
-[![codecov](https://codecov.io/gh/arriba-tools/graph-data/graph/badge.svg)](https://codecov.io/gh/arriba-tools/graph-data)
+[![Build](https://github.com/arriba-tools/charts/actions/workflows/build.yml/badge.svg)](https://github.com/arriba-tools/charts/actions/workflows/build.yml)
+[![Lint](https://github.com/arriba-tools/charts/actions/workflows/lint.yml/badge.svg)](https://github.com/arriba-tools/charts/actions/workflows/lint.yml)
+[![codecov](https://codecov.io/gh/arriba-tools/charts/graph/badge.svg)](https://codecov.io/gh/arriba-tools/charts)
 
 Draws benchmark results and other data as standalone SVGs from Python. They follow the reader's light
-or dark mode, on GitHub too. Two files, standard library only.
+or dark mode, on GitHub too. Standard library only.
 
 ```python
-from data_charts import bar_table
-from data_graphs import SERIES, Svg, caption, legend
+from arriba_charts import SERIES, Svg, bar_table, caption, legend
 
 builds = ["1.0", "2.0"]
 rows = [("startup", {"1.0": [51.0, 52.5, 50.2], "2.0": [40.1, 41.0, 39.9]}),
@@ -26,22 +25,17 @@ with open("graph.svg", "w", encoding="utf-8") as f:
 - [Install](#install)
 - [Charts](#charts): [line_graph](#line_graph), [dot_table](#dot_table), [bar_table](#bar_table),
   [change_bars](#change_bars)
-- [Primitives](#primitives): [heatmaps](#heatmaps), [plots of your own](#plots-of-your-own)
+- [Parts](#parts): [heatmaps](#heatmaps), [plots of your own](#plots-of-your-own)
 - [Light and dark mode](#light-and-dark-mode)
 - [Checking a graph](#checking-a-graph)
 - [Use with Claude](#use-with-claude)
 
 ## Install
 
-Download `data_graphs.py` and `data_charts.py` from the
-[releases](https://github.com/arriba-tools/graph-data/releases) and put them next to your script. Keep
-them unchanged, so that a later release can replace them.
-
-Or install them as a package with [uv](https://docs.astral.sh/uv/). In a project with a
-`pyproject.toml`:
+With [uv](https://docs.astral.sh/uv/), in a project with a `pyproject.toml`:
 
 ```
-uv add git+https://github.com/arriba-tools/graph-data --tag 1.0.0
+uv add git+https://github.com/arriba-tools/charts --tag 1.0.0
 ```
 
 For a script on its own, put this at the top and run it with `uv run graph.py`:
@@ -49,18 +43,28 @@ For a script on its own, put this at the top and run it with `uv run graph.py`:
 ```python
 # /// script
 # requires-python = ">=3.9"
-# dependencies = ["graph-data @ git+https://github.com/arriba-tools/graph-data@1.0.0"]
+# dependencies = ["arriba-charts @ git+https://github.com/arriba-tools/charts@1.0.0"]
 # ///
 ```
 
-Name a release, so that a later one can't change your graphs. Delete any copies of the two files next
-to your script, since Python uses those first.
+Name a release, so that a later one can't change your graphs.
+
+For a script that has to run with nothing installed, copy the `arriba_charts` folder next to it from a
+[release](https://github.com/arriba-tools/charts/releases):
+
+```
+gh release download 1.0.0 -R arriba-tools/charts -p arriba_charts.zip
+unzip -o arriba_charts.zip -d scripts
+```
+
+Keep the folder unchanged, so that a later release can replace it. Delete it when you install the
+package, since Python uses the copy first.
 
 Needs Python 3.9 or later.
 
 ## Charts
 
-Each is one call that draws its own axes, headings, and labels. They are in `data_charts.py`.
+Each is one call that draws its own axes, headings, and labels. They are in `charts.py`.
 
 | Chart | Shows |
 |-------|-------|
@@ -124,12 +128,12 @@ change_bars(svg, x, y, w, rows, columns)
 - `rows` are `(label, change, cells)`, with a cell for each heading in `columns`.
 - Better grows to the right, whichever its sign.
 
-## Primitives
+## Parts
 
-What the charts are made of, for graphs they don't cover. They are in `data_graphs.py`.
+What the charts are made of, for graphs they don't cover. They are in `parts.py`.
 
-| Primitives | Draw |
-|------------|------|
+| Parts | Draw |
+|-------|------|
 | `Svg` | The canvas, which `finish` turns into the text of an SVG |
 | `axes`, `Axis` | A plot frame with ticks and titles, linear or log |
 | `marker`, `dodge_markers` | Points with a hover title, kept apart when they overlap |
@@ -158,7 +162,7 @@ here is in [`tests/test_graphs.py`](tests/test_graphs.py).
 
 ## Light and dark mode
 
-- Use the colors in `data_graphs.py`, such as `INK`, `GRID`, and `SERIES`. `finish` adds their dark
+- Use the colors in `parts.py`, such as `INK`, `GRID`, and `SERIES`. `finish` adds their dark
   counterparts to the SVG.
 - Set colors as `fill` and `stroke` attributes. Dark mode doesn't reach classes and inline styles.
 - For another background, pass `Svg(width, surface=..., dark_surface=...)`.
@@ -168,8 +172,8 @@ here is in [`tests/test_graphs.py`](tests/test_graphs.py).
 `render-svg` turns SVGs into PNGs with Chrome, Chromium, or Edge, and prints where it put them:
 
 ```
-uvx --from git+https://github.com/arriba-tools/graph-data render-svg graph.svg
-uvx --from git+https://github.com/arriba-tools/graph-data render-svg --dark graph.svg
+uvx --from git+https://github.com/arriba-tools/charts render-svg graph.svg
+uvx --from git+https://github.com/arriba-tools/charts render-svg --dark graph.svg
 ```
 
 ## Use with Claude

@@ -1,5 +1,5 @@
 [project]
-name = "graph-data"
+name = "arriba-charts"
 version = "1.0.0"
 description = "Data graphs as standalone SVGs from Python, in light and dark mode, with no dependencies"
 readme = "README.md"
@@ -8,10 +8,10 @@ license-files = ["LICENSE"]
 requires-python = ">=3.9"
 
 [project.urls]
-Repository = "https://github.com/arriba-tools/graph-data"
+Repository = "https://github.com/arriba-tools/charts"
 
 [project.scripts]
-render-svg = "render_svg:main"
+render-svg = "arriba_charts.render:main"
 
 [dependency-groups]
 dev = ["coverage", "ruff"]
@@ -21,7 +21,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-py-modules = ["data_charts", "data_graphs", "render_svg"]
+packages = ["arriba_charts"]
 
 [tool.ruff]
 line-length = 100
@@ -30,4 +30,4 @@ line-length = 100
 select = ["E", "F", "W"]
 
 [tool.coverage.run]
-include = ["data_charts.py", "data_graphs.py", "render_svg.py"]
+source = ["arriba_charts"]
