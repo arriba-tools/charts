@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 from xml.dom import minidom
 
@@ -156,6 +157,14 @@ class Package(unittest.TestCase):
     def test_exports(self):
         for name in arriba_charts.__all__:
             self.assertIs(getattr(arriba_charts, name), getattr(c, name, getattr(g, name, None)))
+
+    def test_exports_all_but_the_helpers(self):
+        helpers = {"BAR_H", "BAR_PITCH", "CHANGE_ROW", "DOT_ROW", "LABEL_GAP", "RUN_R", "dot_axis",
+                   "heat_stripes", "nearest_on", "smooth_path", "spread_cluster", "spread_labels",
+                   "spread_runs"}
+        names = {name for module in (c, g) for name, value in vars(module).items()
+                 if not name.startswith("_") and not isinstance(value, types.ModuleType)}
+        self.assertEqual(names - set(arriba_charts.__all__), helpers)
 
     def test_works_as_a_copied_folder(self):
         with tempfile.TemporaryDirectory() as folder:
