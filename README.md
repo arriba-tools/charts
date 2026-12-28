@@ -35,25 +35,17 @@ with open("graph.svg", "w", encoding="utf-8") as f:
 With [uv](https://docs.astral.sh/uv/), in a project with a `pyproject.toml`:
 
 ```
-uv add git+https://github.com/arriba-tools/charts --tag 1.0.0
+uv add git+https://github.com/arriba-tools/charts --tag <release>
 ```
 
-For a script on its own, put this at the top and run it with `uv run graph.py`:
+Name a [release](https://github.com/arriba-tools/charts/releases), so that a later one can't change
+your graphs.
 
-```python
-# /// script
-# requires-python = ">=3.9"
-# dependencies = ["arriba-charts @ git+https://github.com/arriba-tools/charts@1.0.0"]
-# ///
-```
-
-Name a release, so that a later one can't change your graphs.
-
-For a script that has to run with nothing installed, copy the `arriba_charts` folder next to it from a
-[release](https://github.com/arriba-tools/charts/releases):
+For a script that has to run with nothing installed, copy the `arriba_charts` folder from the latest
+release next to it:
 
 ```
-gh release download 1.0.0 -R arriba-tools/charts -p arriba_charts.zip
+gh release download -R arriba-tools/charts -p arriba_charts.zip
 unzip -o arriba_charts.zip -d scripts
 ```
 
