@@ -125,8 +125,8 @@ class Svg:
             dark[self.surface] = dark.pop(SURFACE)
         # Attribute selectors outrank presentation attributes, so dark mode
         # swaps every themed color in place without touching the body markup.
-        rules = "".join(f'[fill="{l}"]{{fill:{d}}}[stroke="{l}"]{{stroke:{d}}}'
-                        for l, d in dark.items())
+        rules = "".join(f'[fill="{a}"]{{fill:{b}}}[stroke="{a}"]{{stroke:{b}}}'
+                        for a, b in dark.items())
         header = [
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" '
             f'height="{height}" viewBox="0 0 {self.w} {height}" '
@@ -148,7 +148,8 @@ def marker(svg, shape, x, y, color, title):
         body = (f'<rect x="{x - r:.1f}" y="{y - r:.1f}" width="{2 * r:.1f}" '
                 f'height="{2 * r:.1f}" fill="{color}" {ring}/>')
     elif shape == "diamond":
-        pts = f"{x:.1f},{y - r - 1:.1f} {x + r + 1:.1f},{y:.1f} {x:.1f},{y + r + 1:.1f} {x - r - 1:.1f},{y:.1f}"
+        pts = (f"{x:.1f},{y - r - 1:.1f} {x + r + 1:.1f},{y:.1f} "
+               f"{x:.1f},{y + r + 1:.1f} {x - r - 1:.1f},{y:.1f}")
         body = f'<polygon points="{pts}" fill="{color}" {ring}/>'
     elif shape == "triangle":
         pts = f"{x:.1f},{y - r - 1:.1f} {x + r + 1:.1f},{y + r:.1f} {x - r - 1:.1f},{y + r:.1f}"
