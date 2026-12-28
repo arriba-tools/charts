@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#138a9d"]{fill:#17a2b8}[stroke="#138a9d"]{stroke:#17a2b8}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#7a7668"]{fill:#948e82}[stroke="#7a7668"]{stroke:#948e82}}</style>
+<rect width="760" height="232" fill="#fcfcfb"/>
+<defs><pattern id="heat-better" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="10" fill="#1baf7a" fill-opacity="0.15"/></pattern><pattern id="heat-worse" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="10" fill="#e34948" fill-opacity="0.15"/></pattern></defs>
+<text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Change by input and level</text>
+<text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Confirmed when past the noise of 5 passes</text>
+<text x="744.0" y="24" font-size="11" text-anchor="end"><tspan dx="1" font-size="15" fill="#1baf7a" fill-opacity="0.20">■</tspan><tspan dx="1" font-size="15" fill="#1baf7a" fill-opacity="0.40">■</tspan><tspan dx="1" font-size="15" fill="#1baf7a" fill-opacity="0.62">■</tspan><tspan dx="5" fill="#0b0b0b">faster</tspan><tspan dx="18" font-size="15" fill="#e34948" fill-opacity="0.20">■</tspan><tspan dx="1" font-size="15" fill="#e34948" fill-opacity="0.40">■</tspan><tspan dx="1" font-size="15" fill="#e34948" fill-opacity="0.62">■</tspan><tspan dx="5" fill="#0b0b0b">slower</tspan><tspan dx="18" font-size="15" fill="url(#heat-better)">■</tspan><tspan dx="1" font-size="15" fill="url(#heat-worse)">■</tspan><tspan dx="5" fill="#0b0b0b">unconfirmed</tspan><tspan dx="18" font-size="15" fill="#e7e6e2">■</tspan><tspan dx="5" fill="#0b0b0b">under 1%</tspan></text>
+<text x="744.0" y="40.0" font-size="10" fill="#52514e" text-anchor="end" font-weight="normal">stronger color: 10% and 25% or more</text>
+<text x="255.0" y="76.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">text</text>
+<line x1="124.0" y1="80.0" x2="386.0" y2="80.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="480.0" y="76.0" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="normal">logs</text>
+<line x1="394.0" y1="80.0" x2="566.0" y2="80.0" stroke="#e7e6e2" stroke-width="1"/>
+<text x="165.0" y="92.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="255.0" y="92.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal">6</text>
+<text x="345.0" y="92.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal">9</text>
+<text x="435.0" y="92.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal">1</text>
+<text x="525.0" y="92.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal">9</text>
+<text x="16.0" y="120.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">x86</text>
+<g><title>x86: -31.0%</title>
+<rect x="121.0" y="103.0" width="88" height="26" rx="3" fill="#1baf7a" fill-opacity="0.62"/>
+<text x="165.0" y="120.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">−31%</text>
+</g>
+<g><title>x86: -12.0%</title>
+<rect x="211.0" y="103.0" width="88" height="26" rx="3" fill="#1baf7a" fill-opacity="0.40"/>
+<text x="255.0" y="120.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">−12%</text>
+</g>
+<g><title>x86: -4.0%</title>
+<rect x="301.0" y="103.0" width="88" height="26" rx="3" fill="url(#heat-better)"/>
+<text x="345.0" y="120.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">−4%</text>
+</g>
+<g><title>x86: 0.3%</title>
+<rect x="391.0" y="103.0" width="88" height="26" rx="3" fill="#e7e6e2"/>
+<text x="435.0" y="120.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">+0.3%</text>
+</g>
+<g><title>x86: 18.0%</title>
+<rect x="481.0" y="103.0" width="88" height="26" rx="3" fill="#e34948" fill-opacity="0.40"/>
+<text x="525.0" y="120.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">+18%</text>
+</g>
+<text x="16.0" y="148.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">arm</text>
+<g><title>arm: -8.0%</title>
+<rect x="121.0" y="131.0" width="88" height="26" rx="3" fill="#1baf7a" fill-opacity="0.20"/>
+<text x="165.0" y="148.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">−8%</text>
+</g>
+<g><title>arm: 26.0%</title>
+<rect x="211.0" y="131.0" width="88" height="26" rx="3" fill="#e34948" fill-opacity="0.62"/>
+<text x="255.0" y="148.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">+26%</text>
+</g>
+<g><title>arm: 3.0%</title>
+<rect x="301.0" y="131.0" width="88" height="26" rx="3" fill="url(#heat-worse)"/>
+<text x="345.0" y="148.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">+3%</text>
+</g>
+<g><title>arm: -0.6%</title>
+<rect x="391.0" y="131.0" width="88" height="26" rx="3" fill="#e7e6e2"/>
+<text x="435.0" y="148.0" font-size="10" fill="#52514e" text-anchor="middle" font-weight="normal" font-variant-numeric="tabular-nums">−0.6%</text>
+</g>
+<g><title>arm: -15.0%</title>
+<rect x="481.0" y="131.0" width="88" height="26" rx="3" fill="#1baf7a" fill-opacity="0.40"/>
+<text x="525.0" y="148.0" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-variant-numeric="tabular-nums">−15%</text>
+</g>
+<text x="16.0" y="206.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">example 1.0  ·  example 2.0  ·  Example CPU, 16 GB</text>
+<text x="16.0" y="220.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">reproduce: UPDATE=1 python3 -m unittest discover tests</text>
+<text x="16.0" y="190.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="190.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">made-up numbers</text>
+<a href="https://github.com/arriba-tools/graph-data"><text x="744" y="220" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/arriba-tools/graph-data</text></a>
+</svg>
