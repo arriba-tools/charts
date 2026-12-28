@@ -14,6 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GOLDEN = ROOT / "tests" / "golden"
 sys.path.insert(0, str(ROOT))
 
+import data_charts as c  # noqa: E402
 import data_graphs as g  # noqa: E402
 
 WIDTH = 760
@@ -29,7 +30,7 @@ def line_graph(svg):
     rows = [("scan", {"1.0": {1: 4.0, 2: 8.1, 4: 16.3, 8: 33.0, 16: 65.0},
                       "2.0": {1: 3.8, 2: 7.0, 4: 12.2, 8: 21.0, 16: 38.0},
                       "2.1": {1: 3.9, 2: 6.1, 8: 15.5, 16: 27.0}})]
-    return g.line_graph(svg, 16, y, WIDTH - 32, 240, rows, BUILDS, "time per scan",
+    return c.line_graph(svg, 16, y, WIDTH - 32, 240, rows, BUILDS, "time per scan",
                         "files (thousands)", str, ms)
 
 
@@ -39,7 +40,7 @@ def dot_table(svg):
             ("logs", {"zlib": 24.0, "fast": 13.0, "small": 23.9}),
             ("images", {"zlib": 8.0, "fast": 7.7, "small": "failed"})]
     tools = [("zlib", "1.3"), ("fast", "2.0"), ("small", "0.9")]
-    return g.dot_table(svg, 16, y, WIDTH - 32, rows, tools, "zlib", "fast",
+    return c.dot_table(svg, 16, y, WIDTH - 32, rows, tools, "zlib", "fast",
                        "decompression time", ms)[0]
 
 
@@ -51,7 +52,7 @@ def bar_table(svg, **kw):
                          "2.1": [31.0, 30.2, 30.9, 37.5]}),
             ("search", {"1.0": [120.0, 118.0, 125.0], "2.0": [131.0, 129.5, 133.0],
                         "2.1": "failed"})]
-    return g.bar_table(svg, 16, y, WIDTH - 32, rows, BUILDS, "Time", ms, **kw)[0]
+    return c.bar_table(svg, 16, y, WIDTH - 32, rows, BUILDS, "Time", ms, **kw)[0]
 
 
 def bar_table_fastest(svg):
@@ -63,7 +64,7 @@ def change_bars(svg):
                   "In order of release, against the one before")
     rows = [("1.1", -42.5, ("10 MB", "5.75 MB")), ("1.2", 12.0, ("3 MB", "3.36 MB")),
             ("1.3", -99.99, ("9 GB", "0.9 MB")), ("1.4", "failed", ("1 MB", "none"))]
-    return g.change_bars(svg, 16, y, WIDTH - 32, rows, ("Before", "After"), better="smaller",
+    return c.change_bars(svg, 16, y, WIDTH - 32, rows, ("Before", "After"), better="smaller",
                          worse="larger", kind="Release")
 
 
@@ -170,10 +171,10 @@ class BadInput(unittest.TestCase):
                 lambda: g.axes(svg, 0, 0, 100, 100, (0, 1), (0, 1), "", "y"),
                 lambda: g.better_hint(svg, 0, 0, 100, 100, "nowhere"),
                 lambda: g.outline(svg, [], 0, 0, "empty"),
-                lambda: g.change_bars(svg, 0, 0, 700, [("a", 1.0, ("x",))]),
-                lambda: g.bar_table(svg, 0, 0, 100, rows, BUILDS[:2], "Time", ms),
-                lambda: g.bar_table(svg, 0, 0, 700, rows, BUILDS[:1], "Time", ms),
-                lambda: g.dot_table(svg, 0, 0, 700, [], [("a", "")], "a", "a", "time", ms)):
+                lambda: c.change_bars(svg, 0, 0, 700, [("a", 1.0, ("x",))]),
+                lambda: c.bar_table(svg, 0, 0, 100, rows, BUILDS[:2], "Time", ms),
+                lambda: c.bar_table(svg, 0, 0, 700, rows, BUILDS[:1], "Time", ms),
+                lambda: c.dot_table(svg, 0, 0, 700, [], [("a", "")], "a", "a", "time", ms)):
             with self.assertRaises(ValueError):
                 call()
 
