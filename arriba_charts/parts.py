@@ -20,7 +20,7 @@ FILL_INK = "#111111"  # Text on a colored fill. It must differ from INK, which d
 # Categorical slots in fixed order, assigned by series position, never cycled.
 # The neutral last slot is for a series of least interest, order inputs so.
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100",
-          "#e87ba4", "#008300", "#4a3aa7", "#e34948", "#a6339a", "#7a7668"]
+          "#e87ba4", "#008300", "#4a3aa7", "#e34948", "#a6339a", "#6e7177"]
 
 # Dark-mode counterparts, the same hues re-stepped for the dark surface.
 # Colors absent here keep their light value in both modes.
@@ -36,7 +36,7 @@ DARK = {
     "#e87ba4": "#d1678f",
     "#4a3aa7": "#7263cf",
     "#a6339a": "#c257b5",
-    "#7a7668": "#948e82",
+    "#6e7177": "#948e82",
 }
 
 SHAPES = ["circle", "square", "diamond", "triangle", "cross", "triangle-down"]
