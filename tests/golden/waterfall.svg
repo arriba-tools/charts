@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="376" viewBox="0 0 760 376" font-family="system-ui, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#fcfcfb"]{fill:#201f1d}[stroke="#fcfcfb"]{stroke:#201f1d}[fill="#0b0b0b"]{fill:#e8e6e3}[stroke="#0b0b0b"]{stroke:#e8e6e3}[fill="#52514e"]{fill:#a8a49d}[stroke="#52514e"]{stroke:#a8a49d}[fill="#e7e6e2"]{fill:#343230}[stroke="#e7e6e2"]{stroke:#343230}[fill="#c98500"]{fill:#d69a2d}[stroke="#c98500"]{stroke:#d69a2d}[fill="#138a9d"]{fill:#17a2b8}[stroke="#138a9d"]{stroke:#17a2b8}[fill="#eb6834"]{fill:#dd5c26}[stroke="#eb6834"]{stroke:#dd5c26}[fill="#eda100"]{fill:#c08800}[stroke="#eda100"]{stroke:#c08800}[fill="#e87ba4"]{fill:#d1678f}[stroke="#e87ba4"]{stroke:#d1678f}[fill="#4a3aa7"]{fill:#7263cf}[stroke="#4a3aa7"]{stroke:#7263cf}[fill="#a6339a"]{fill:#c257b5}[stroke="#a6339a"]{stroke:#c257b5}[fill="#6e7177"]{fill:#948e82}[stroke="#6e7177"]{stroke:#948e82}}</style>
+<rect width="760" height="376" fill="#fcfcfb"/>
+<text x="16.0" y="24.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">Startup time from 1.0 to 2.0 by change</text>
+<text x="16.0" y="40.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">Measured after each change, in the order they were made</text>
+<text x="744.0" y="62" font-size="11" text-anchor="end"><tspan dx="0" font-size="14" fill="#2a78d6">■</tspan><tspan dx="5" fill="#0b0b0b">faster</tspan><tspan dx="16" font-size="14" fill="#eb6834">■</tspan><tspan dx="5" fill="#0b0b0b">slower</tspan><tspan dx="16" font-size="14" fill="#6e7177">■</tspan><tspan dx="5" fill="#0b0b0b">whole startup</tspan></text>
+<line x1="16.0" y1="78.0" x2="744.0" y2="78.0" stroke="#e7e6e2" stroke-width="2"/>
+<text x="16.0" y="96.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">Step</text>
+<text x="158.3" y="96.0" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">← faster</text>
+<text x="647.4" y="96.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">vs 1.0</text>
+<text x="744.0" y="96.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal">total so far</text>
+<line x1="16.0" y1="134.0" x2="744.0" y2="134.0" stroke="#e7e6e2" stroke-width="1"/>
+<path transform="translate(158.3 120.0) scale(1 1)" d="M0.0 -8.0 h361.8 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-361.8 z" fill="#6e7177"><title>1.0: 52.0 ms</title></path>
+<text x="16.0" y="124.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">1.0</text>
+<text x="531.1" y="124.0" font-size="11" fill="#6e7177" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">52.0 ms</text>
+<text x="647.4" y="124.0" font-size="11" fill="#6e7177" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums"></text>
+<text x="744.0" y="124.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">52.0 ms</text>
+<line x1="16.0" y1="162.0" x2="744.0" y2="162.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="524.1" y1="128.0" x2="524.1" y2="156.0" stroke="#52514e" stroke-width="1"/>
+<path transform="translate(524.1 148.0) scale(-1 1)" d="M0.0 -8.0 h89.6 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-89.6 z" fill="#2a78d6"><title>cache the config: -13.3 ms</title></path>
+<text x="16.0" y="152.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">cache the config</text>
+<text x="531.1" y="152.0" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">-13.3 ms</text>
+<text x="647.4" y="152.0" font-size="11" fill="#2a78d6" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-25.6%</text>
+<text x="744.0" y="152.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">38.7 ms</text>
+<line x1="16.0" y1="190.0" x2="744.0" y2="190.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="430.6" y1="156.0" x2="430.6" y2="184.0" stroke="#52514e" stroke-width="1"/>
+<path transform="translate(430.6 176.0) scale(-1 1)" d="M0.0 -8.0 h63.5 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-63.5 z" fill="#2a78d6"><title>load plugins late: -9.6 ms</title></path>
+<text x="16.0" y="180.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">load plugins late</text>
+<text x="437.6" y="180.0" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">-9.6 ms</text>
+<text x="647.4" y="180.0" font-size="11" fill="#2a78d6" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-18.5%</text>
+<text x="744.0" y="180.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">29.1 ms</text>
+<line x1="16.0" y1="218.0" x2="744.0" y2="218.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="363.0" y1="184.0" x2="363.0" y2="212.0" stroke="#52514e" stroke-width="1"/>
+<path transform="translate(363.0 204.0) scale(-1 1)" d="M0.0 -8.0 h38.9 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-38.9 z" fill="#2a78d6"><title>scan in parallel: -6.1 ms</title></path>
+<text x="16.0" y="208.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">scan in parallel</text>
+<text x="370.0" y="208.0" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">-6.1 ms</text>
+<text x="647.4" y="208.0" font-size="11" fill="#2a78d6" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-11.7%</text>
+<text x="744.0" y="208.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">23.0 ms</text>
+<line x1="16.0" y1="246.0" x2="744.0" y2="246.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="320.1" y1="212.0" x2="320.1" y2="240.0" stroke="#52514e" stroke-width="1"/>
+<path transform="translate(320.1 232.0) scale(1 1)" d="M0.0 -8.0 h29.8 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-29.8 z" fill="#eb6834"><title>check every file: +4.8 ms</title></path>
+<text x="16.0" y="236.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">check every file</text>
+<text x="360.9" y="236.0" font-size="11" fill="#eb6834" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">+4.8 ms</text>
+<text x="647.4" y="236.0" font-size="11" fill="#eb6834" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">+9.2%</text>
+<text x="744.0" y="236.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">27.8 ms</text>
+<line x1="16.0" y1="274.0" x2="744.0" y2="274.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="353.9" y1="240.0" x2="353.9" y2="268.0" stroke="#52514e" stroke-width="1"/>
+<path transform="translate(353.9 260.0) scale(-1 1)" d="M0.0 -8.0 h7.3 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-7.3 z" fill="#6e7177" fill-opacity="0.35"><title>unexplained: -1.6 ms</title></path>
+<text x="16.0" y="264.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">unexplained</text>
+<text x="360.9" y="264.0" font-size="11" fill="#6e7177" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">-1.6 ms</text>
+<text x="647.4" y="264.0" font-size="11" fill="#6e7177" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">-3.1%</text>
+<text x="744.0" y="264.0" font-size="11" fill="#52514e" text-anchor="end" font-weight="normal" font-variant-numeric="tabular-nums">26.2 ms</text>
+<line x1="16.0" y1="302.0" x2="744.0" y2="302.0" stroke="#e7e6e2" stroke-width="1"/>
+<line x1="342.6" y1="268.0" x2="342.6" y2="296.0" stroke="#52514e" stroke-width="1"/>
+<path transform="translate(158.3 288.0) scale(1 1)" d="M0.0 -8.0 h180.3 a4 4 0 0 1 4 4 v8.0 a4 4 0 0 1 -4 4 h-180.3 z" fill="#6e7177"><title>2.0: 26.2 ms</title></path>
+<text x="16.0" y="292.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">2.0</text>
+<text x="349.6" y="292.0" font-size="11" fill="#6e7177" text-anchor="start" font-weight="bold" font-variant-numeric="tabular-nums">26.2 ms</text>
+<text x="647.4" y="292.0" font-size="11" fill="#6e7177" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">-49.6%</text>
+<text x="744.0" y="292.0" font-size="11" fill="#0b0b0b" text-anchor="end" font-weight="bold" font-variant-numeric="tabular-nums">26.2 ms</text>
+<line x1="158.3" y1="106.0" x2="158.3" y2="302.0" stroke="#52514e" stroke-width="1"/>
+<text x="16.0" y="350.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">example 1.0  ·  example 2.0  ·  Example CPU, 16 GB</text>
+<text x="16.0" y="364.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">reproduce: UPDATE=1 python3 -m unittest discover tests</text>
+<text x="16.0" y="334.0" font-size="10" fill="#c98500" text-anchor="start" font-weight="normal">⚠</text>
+<text x="30.0" y="334.0" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">made-up numbers</text>
+<a href="https://github.com/arriba-tools/charts"><text x="744" y="364" font-size="10" fill="#52514e" text-anchor="end" text-decoration="underline">github.com/arriba-tools/charts</text></a>
+</svg>

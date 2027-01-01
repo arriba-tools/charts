@@ -73,6 +73,17 @@ def change_bars(svg):
                          worse="larger", kind="Release")
 
 
+STEPS = [("cache the config", -13.3), ("load plugins late", -9.6), ("scan in parallel", -6.1),
+         ("check every file", 4.8)]
+
+
+def waterfall(svg, steps=STEPS, end=26.2, **kw):
+    y = g.caption(svg, 16, 24, "Startup time from 1.0 to 2.0 by change",
+                  "Measured after each change, in the order they were made")
+    return c.waterfall(svg, 16, y, WIDTH - 32, ("1.0", 52.0), steps, ("2.0", end), ms,
+                       whole="whole startup", **kw)
+
+
 def heatmap(svg):
     y = g.caption(svg, 16, 24, "Change by input and level",
                   "Confirmed when past the noise of 5 passes")
@@ -116,8 +127,8 @@ def timeline(svg):
     return y + 52
 
 
-GRAPHS = [line_graph, dot_table, bar_table, bar_table_fastest, change_bars, heatmap, scatter,
-          timeline]
+GRAPHS = [line_graph, dot_table, bar_table, bar_table_fastest, change_bars, waterfall, heatmap,
+          scatter, timeline]
 
 
 def draw(graph):
@@ -153,15 +164,38 @@ class Graphs(unittest.TestCase):
         self.assertIn("a &lt; b", text)
 
 
+class Waterfall(unittest.TestCase):
+    def draw(self, *args, **kw):
+        svg = g.Svg(WIDTH)
+        waterfall(svg, *args, **kw)
+        return svg.finish(400)
+
+    def test_explains_all(self):
+        self.assertNotIn("unexplained", self.draw(end=52.0 - 13.3 - 9.6 - 6.1 + 4.8))
+        self.assertIn("unexplained: -1.6 ms", self.draw())
+
+    def test_step_without_a_change(self):
+        text = self.draw([("cache", "failed"), ("scan", 0.01), ("check", -25.8)])
+        self.assertIn(">failed<", text)
+        self.assertIn(">0.0 ms<", text)
+        self.assertNotIn("slower", text)
+        self.assertNotIn("unexplained", text)
+
+    def test_higher_is_better(self):
+        text = self.draw([("cache", 8.0)], 60.0, lower_better=False)
+        self.assertIn(f'fill="{g.SERIES[0]}"><title>cache: +8.0 ms', text)
+        self.assertIn("faster \u2192", text)
+
+
 class Package(unittest.TestCase):
     def test_exports(self):
         for name in arriba_charts.__all__:
             self.assertIs(getattr(arriba_charts, name), getattr(c, name, getattr(g, name, None)))
 
     def test_exports_all_but_the_helpers(self):
-        helpers = {"BAR_H", "BAR_PITCH", "CHANGE_ROW", "DOT_ROW", "LABEL_GAP", "RUN_R", "dot_axis",
-                   "heat_stripes", "nearest_on", "smooth_path", "spread_cluster", "spread_labels",
-                   "spread_runs"}
+        helpers = {"BAR_H", "BAR_PITCH", "CHANGE_ROW", "DOT_ROW", "LABEL_GAP", "RUN_R", "STEP_ROW",
+                   "dot_axis", "heat_stripes", "nearest_on", "smooth_path", "spread_cluster",
+                   "spread_labels", "spread_runs"}
         names = {name for module in (c, g) for name, value in vars(module).items()
                  if not name.startswith("_") and not isinstance(value, types.ModuleType)}
         self.assertEqual(names - set(arriba_charts.__all__), helpers)
@@ -203,6 +237,9 @@ class BadInput(unittest.TestCase):
                 lambda: g.better_hint(svg, 0, 0, 100, 100, "nowhere"),
                 lambda: g.outline(svg, [], 0, 0, "empty"),
                 lambda: c.change_bars(svg, 0, 0, 700, [("a", 1.0, ("x",))]),
+                lambda: c.waterfall(svg, 0, 0, 100, ("a", 2.0), [], ("b", 1.0), ms),
+                lambda: c.waterfall(svg, 0, 0, 700, ("a", 0), [], ("b", 1.0), ms),
+                lambda: c.waterfall(svg, 0, 0, 700, ("a", 2.0), [("x", -3.0)], ("b", 1.0), ms),
                 lambda: c.bar_table(svg, 0, 0, 100, rows, BUILDS[:2], "Time", ms),
                 lambda: c.bar_table(svg, 0, 0, 700, rows, BUILDS[:1], "Time", ms),
                 lambda: c.dot_table(svg, 0, 0, 700, [], [("a", "")], "a", "a", "time", ms)):

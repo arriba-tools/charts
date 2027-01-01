@@ -24,7 +24,7 @@ with open("graph.svg", "w", encoding="utf-8") as f:
 
 - [Install](#install)
 - [Charts](#charts): [line_graph](#line_graph), [dot_table](#dot_table), [bar_table](#bar_table),
-  [change_bars](#change_bars)
+  [change_bars](#change_bars), [waterfall](#waterfall)
 - [Parts](#parts): [heatmaps](#heatmaps), [plots of your own](#plots-of-your-own)
 - [Light and dark mode](#light-and-dark-mode)
 - [Checking a graph](#checking-a-graph)
@@ -64,6 +64,7 @@ Each is one call that draws its own axes, headings, and labels. They are in `cha
 | [`dot_table`](#dot_table) | Each tool's change against a baseline, one row per input |
 | [`bar_table`](#bar_table) | Builds on workloads that each ran several times |
 | [`change_bars`](#change_bars) | One percent change per row |
+| [`waterfall`](#waterfall) | How much each step adds to a change |
 
 - `x`, `y`, and `w` place the chart. A chart without enough room raises an error that names the width
   it needs.
@@ -119,6 +120,20 @@ change_bars(svg, x, y, w, rows, columns)
 
 - `rows` are `(label, change, cells)`, with a cell for each heading in `columns`.
 - Better grows to the right, whichever its sign.
+
+### waterfall
+
+```python
+waterfall(svg, x, y, w, start, steps, end, fmt)
+```
+
+![Startup time from 1.0 to 2.0, with a bar for what each change took off or added](tests/golden/waterfall.svg)
+
+- `start` and `end` are `(label, value)`, and `steps` are `(label, change)` in the unit of the value.
+- Make the changes one after another and measure after each. Changes measured on their own often
+  don't add up.
+- What the steps don't add up to gets a row of its own, `unexplained`.
+- Bars start at zero, so small steps are hard to see. Use `change_bars` for those.
 
 ## Parts
 
